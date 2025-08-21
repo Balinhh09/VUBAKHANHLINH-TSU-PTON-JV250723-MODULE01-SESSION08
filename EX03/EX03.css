@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+footer {
+    border: 1px solid transparent;
+    flex-wrap: wrap;
+}
+
+.footer-info {
+    display: flex;
+    background-color: rgb(44, 43, 43);
+    color: white;
+}
+
+.info {
+    width: 50%;
+    height: 70px;
+    padding: 30px;
+    border: 1px solid transparent;
+}
+
+@media screen and (max-width: 768px) {
+    .info {
+        width: 100%
+    }
+
+    .footer-info {
+        flex-direction: column;
+    }
+}

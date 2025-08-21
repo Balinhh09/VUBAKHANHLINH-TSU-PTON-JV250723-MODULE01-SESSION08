@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.column {
+    width: calc(25% - 5px);
+    height: 35px;
+    background-color: rgb(244, 132, 150);
+    color: white;
+    line-height: 30px;
+    text-align: center;
+}
+
+@media screen and (max-width: 1024px) {
+    .column {
+        width: calc(50% - 5px);
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .column {
+        width: calc(100% - 5px);
+    }
+}
